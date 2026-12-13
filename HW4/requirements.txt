@@ -1,0 +1,6 @@
+pytest
+httpx
+pydantic
+jsonschema
+faker
+allure-pytest
